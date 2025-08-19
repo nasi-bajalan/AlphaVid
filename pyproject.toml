@@ -1,0 +1,17 @@
+[project]
+name = "alphavid"
+version = "0.1.0"
+description = "Removes the background of the videos"
+readme = "README.md"
+authors = [
+    { name = "Starship", email = "nbajalan@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python>=4.12.0.88",
+    "rembg>=2.0.67",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
